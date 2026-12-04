@@ -47,7 +47,7 @@ export default function Sobre() {
             <div className="absolute inset-0 hidden bg-gradient-to-r from-white/90 via-white/75 to-white/20 md:block" />
 
             <div className="relative mx-auto max-w-5xl text-center">
-                <p className="text-4xl font-semibold uppercase tracking-wider text-sky-700">GC Solar ☀️</p>
+                <p className="text-4xl font-semibold uppercase tracking-wider text-sky-700">GC Solar</p>
                 <h2 className="mx-auto mt-3 max-w-2xl text-3xl font-bold text-gray-900 md:text-4xl">{sobre.titulo}</h2>
 
                 <div className="mx-auto mt-6 max-w-2xl space-y-4 text-lg text-gray-700">
